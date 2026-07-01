@@ -164,3 +164,66 @@ body {
 .nav-item.active {
     color: var(--nav-icon-active);
             }
+
+/* --- ESTILOS DO FORMULÁRIO (v0.0.2) --- */
+.form-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.input-field {
+    width: 100%;
+    padding: 15px;
+    border-radius: 12px;
+    border: none;
+    background-color: rgba(255, 255, 255, 0.05);
+    color: var(--text-light);
+    font-size: 16px;
+    outline: none;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.input-field::placeholder {
+    color: var(--text-muted);
+}
+
+.input-field:focus {
+    border-color: var(--color-purple);
+}
+
+/* --- ESTILOS DO LOG --- */
+.log-title {
+    color: var(--text-light);
+    font-size: 16px;
+    margin-bottom: 15px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding-bottom: 5px;
+}
+
+.log-item {
+    background-color: rgba(0, 0, 0, 0.2);
+    border-left: 4px solid var(--color-green);
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.log-text {
+    color: var(--text-light);
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.log-time {
+    color: var(--text-muted);
+    font-size: 11px;
+    font-style: italic;
+}
+
+/* Ajuste nos links da Navbar */
+.nav-item {
+    text-decoration: none; /* Remove o sublinhado padrão dos links */
+    }
+    
